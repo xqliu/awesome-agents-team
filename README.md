@@ -125,6 +125,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 | Product | Openness | Deployment | Status | Use Case | Deep Dive |
 |---------|----------|-----------|--------|----------|-----------|
 | [Agent Barn](products/agent-barn.md) | Open source (Apache-2.0) | Self-hosted | Active | Chat-first control plane for AI agents on your own Kubernetes | 📄 |
+| [agency-agents](products/agency-agents.md) | Open source (MIT) | Local-first | Active | Agent personality library | 📄 |
 | [AionUi](products/aionui.md) | Open source (Apache-2.0) | Local-first | Active | Cowork desktop with multi-agent orchestration | 📄 |
 | [botmux](products/botmux.md) | Open source (MIT) | Self-hosted | Active | Feishu/Lark bridge for AI coding CLIs | 📄 |
 | [Bloome](products/bloome.md) | Closed source | Cloud | Active / Beta | Consumer job search | 📄 |
