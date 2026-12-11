@@ -43,6 +43,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 > Source code is publicly available under an OSI-approved or source-available license.
 
 - [agency-agents](products/agency-agents.md) — 144+ production-ready AI agent personalities across 12 divisions for Claude Code, Copilot, Cursor, and more. `local-first` `open-source`
+- [Agent Barn](products/agent-barn.md) — Self-hosted control plane that puts agents in Slack, Teams, Telegram or Discord, runs OpenClaw and Hermes runtimes on your Kubernetes cluster, and records every conversation, tool call, log and cost. `self-hosted` `open-source`
 - [agentUniverse](products/agentuniverse.md) — Multi-agent framework from AntGroup financial practices with collaborative patterns, visual workflows, and extensive model support. `self-hosted` `open-source`
 - [AionUi](products/aionui.md) — Free open-source Cowork desktop app with built-in agent engine, multi-agent orchestration, and 24/7 scheduled automation. `local-first` `open-source`
 - [botmux](products/botmux.md) — Bridge Feishu/Lark to AI coding CLIs: each DM, group, or topic spawns its own live-streaming CLI session. `self-hosted` `open-source`
@@ -123,6 +124,7 @@ Products link to a dedicated deep-dive page in [`products/`](products/).
 
 | Product | Openness | Deployment | Status | Use Case | Deep Dive |
 |---------|----------|-----------|--------|----------|-----------|
+| [Agent Barn](products/agent-barn.md) | Open source (Apache-2.0) | Self-hosted | Active | Chat-first control plane for AI agents on your own Kubernetes | 📄 |
 | [agency-agents](products/agency-agents.md) | Open source (MIT) | Local-first | Active | Agent personality library | 📄 |
 | [AionUi](products/aionui.md) | Open source (Apache-2.0) | Local-first | Active | Cowork desktop with multi-agent orchestration | 📄 |
 | [botmux](products/botmux.md) | Open source (MIT) | Self-hosted | Active | Feishu/Lark bridge for AI coding CLIs | 📄 |
@@ -210,3 +212,4 @@ If this list saved you evaluation time, please [⭐ star the repo](https://githu
 ---
 
 *Licensed under [CC BY-SA 4.0](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md) for how to add entries.*
+
